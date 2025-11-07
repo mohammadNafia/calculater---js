@@ -17,47 +17,52 @@
       @import url(https://cdnjs.cloudflare.com/ajax/libs/MaterialDesign-Webfont/5.3.45/css/materialdesignicons.min.css);
     </style>
     <div>
+      <!-- Main Background -->
       <div
-        class="min-w-screen min-h-screen bg-gray-100 flex items-center justify-center px-5 py-5"
+        class="min-w-screen min-h-screen bg-[#FAF3E1] flex items-center justify-center px-5 py-5"
       >
+        <!-- Calculator Card -->
         <div
-          class="w-full mx-auto rounded-xl bg-gray-100 shadow-xl text-gray-800 relative overflow-hidden"
+          class="w-full mx-auto rounded-xl bg-[#F5E7C6] shadow-xl text-[#222222] relative overflow-hidden"
           style="max-width: 300px"
         >
+          <!-- Display Area -->
           <div
-            class="w-full h-40 bg-gradient-to-b from-gray-800 to-gray-700 flex items-end text-right"
+            class="w-full h-40 bg-[#222222] flex items-end text-right"
           >
             <div
               id="resulthistory_h"
-              class="w-full py-2 px-6 text-md text-gray-300 font-light absolute top-2 right-0 text-right overflow-x-auto whitespace-nowrap"
+              class="w-full py-2 px-6 text-md text-[#F5E7C6] font-light absolute top-2 right-0 text-right overflow-x-auto whitespace-nowrap"
             ></div>
             <div
               id="result"
-              class="w-full py-5 px-6 text-6xl text-white font-xxl font-thin"
+              class="w-full py-5 px-6 text-6xl text-[#FAF3E1] font-xxl font-thin"
             ></div>
           </div>
-          <div class="w-full bg-gradient-to-b from-indigo-400 to-indigo-500">
+          
+          <!-- Button Container -->
+          <div class="w-full">
             <div class="flex w-full">
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('(')"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-opacity-50 text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   (
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(')')"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-opacity-50 text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   )
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('√')"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-opacity-50 text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -69,7 +74,7 @@
                     stroke-width="2"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    class="lucide lucide-radical-icon lucide-radical"
+                    class="lucide lucide-radical-icon lucide-radical mx-auto"
                   >
                     <path
                       d="M3 12h3.28a1 1 0 0 1 .948.684l2.298 7.934a.5.5 0 0 0 .96-.044L13.82 4.771A1 1 0 0 1 14.792 4H21"
@@ -77,10 +82,10 @@
                   </svg>
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('X2')"
-                  class="w-full h-16 outline-none focus:outline-none bg-indigo-700 bg-opacity-10 hover:bg-opacity-20 text-white text-2xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-2xl font-light"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -92,7 +97,7 @@
                     stroke-width="2"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    class="lucide lucide-subscript-icon lucide-subscript"
+                    class="lucide lucide-subscript-icon lucide-subscript mx-auto"
                   >
                     <path d="m4 5 8 8" />
                     <path d="m12 5-8 8" />
@@ -105,163 +110,167 @@
             </div>
 
             <div class="flex w-full">
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('C')"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-opacity-50 text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   C
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('±')"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-opacity-50 text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   +/-
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('%')"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-opacity-50 text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   %
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('÷')"
-                  class="w-full h-16 outline-none focus:outline-none bg-indigo-700 bg-opacity-10 hover:bg-opacity-20 text-white text-2xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-2xl font-light"
                 >
                   ÷
                 </button>
               </div>
             </div>
+            
             <div class="flex w-full">
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(7)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   7
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(8)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   8
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(9)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   9
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('×')"
-                  class="w-full h-16 outline-none focus:outline-none bg-indigo-700 bg-opacity-10 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   ⨉
                 </button>
               </div>
             </div>
+            
             <div class="flex w-full">
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(4)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   4
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(5)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   5
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(6)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   6
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('-')"
-                  class="w-full h-16 outline-none focus:outline-none bg-indigo-700 bg-opacity-10 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   -
                 </button>
               </div>
             </div>
+            
             <div class="flex w-full">
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(1)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   1
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(2)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   2
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(3)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   3
                 </button>
               </div>
-              <div class="w-1/4 border-r border-b border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('+')"
-                  class="w-full h-16 outline-none focus:outline-none bg-indigo-700 bg-opacity-10 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   +
                 </button>
               </div>
             </div>
+            
             <div class="flex w-full">
-              <div class="w-1/4 border-r border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress(0)"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   0
                 </button>
               </div>
-              <div class="w-1/4 border-r border-indigo-400">
+              <div class="w-1/4">
                 <button
                   onclick="handleButtonPress('.')"
-                  class="w-full h-16 outline-none focus:outline-none hover:bg-indigo-700 hover:bg-opacity-20 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-black/5 transition-colors text-[#222222] text-xl font-light"
                 >
                   .
                 </button>
               </div>
-              <div class="w-2/4 border-r border-indigo-400">
+              <div class="w-2/4">
                 <button
                   id="previous"
                   onclick="handleButtonPress('←')"
-                  class="w-full h-16 outline-none focus:outline-none bg-indigo-700 bg-opacity-30 hover:bg-opacity-40 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none hover:bg-[#FA8112] hover:text-white transition-colors text-[#FA8112] text-xl font-light"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -273,17 +282,17 @@
                     stroke-width="2"
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    class="lucide lucide-move-left-icon lucide-move-left"
+                    class="lucide lucide-move-left-icon lucide-move-left mx-auto"
                   >
                     <path d="M6 8L2 12L6 16" />
                     <path d="M2 12H22" />
                   </svg>
                 </button>
               </div>
-              <div class="w-2/4 border-r border-indigo-400">
+              <div class="w-2/4">
                 <button
                   onclick="handleButtonPress('=')"
-                  class="w-full h-16 outline-none focus:outline-none bg-indigo-700 bg-opacity-30 hover:bg-opacity-40 text-white text-xl font-light"
+                  class="w-full h-16 outline-none focus:outline-none bg-[#FA8112] hover:bg-[#d86e0d] text-white text-xl font-light"
                 >
                   =
                 </button>
